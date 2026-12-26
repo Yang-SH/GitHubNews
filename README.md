@@ -14,7 +14,7 @@
 <!-- reports:index:start -->
 ## 最新报告
 
-- **日报**：[2026-12-25](reports/daily/2026-12-25.md)
+- **日报**：[2026-12-26](reports/daily/2026-12-26.md)
 - **月报**：[2026-12](reports/monthly/2026-12.md)
 - **年报**：[2026](reports/yearly/2026.md)
 
@@ -22,6 +22,7 @@
 
 ### 日报（最新在前）
 
+- [2026-12-26](reports/daily/2026-12-26.md)
 - [2026-12-25](reports/daily/2026-12-25.md)
 - [2026-12-24](reports/daily/2026-12-24.md)
 - [2026-12-23](reports/daily/2026-12-23.md)
@@ -51,7 +52,6 @@
 - [2026-11-27](reports/daily/2026-11-27.md)
 - [2026-11-26](reports/daily/2026-11-26.md)
 - [2026-11-25](reports/daily/2026-11-25.md)
-- [2026-11-24](reports/daily/2026-11-24.md)
 
 ### 月报（最新在前）
 
