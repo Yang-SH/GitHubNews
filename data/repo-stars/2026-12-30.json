@@ -1,0 +1,1097 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T02:56:22.788948+00:00",
+  "source": "github-repos-api",
+  "candidate_policy": "official-trending-last-seen-30d",
+  "candidate_count": 180,
+  "attempted": 180,
+  "http_requests": 180,
+  "succeeded": 180,
+  "failed": 0,
+  "not_attempted": 0,
+  "rate_limit_remaining": 4820,
+  "duration_seconds": 58,
+  "repos": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "stars": 13293,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "stars": 30567,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "HeyPuter/everything",
+      "stars": 17705,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "stars": 277580,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "stars": 130425,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "stars": 23919,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "stars": 96750,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "mattpocock/skills",
+      "stars": 360988,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "stars": 133124,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "stars": 7989,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "stars": 5259,
+      "status": "ok",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "name": "NVIDIA/warp",
+      "stars": 8952,
+      "status": "ok",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "name": "google/or-tools",
+      "stars": 16909,
+      "status": "ok",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "name": "lusor-ai/lusor",
+      "stars": 3096,
+      "status": "ok",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "stars": 89090,
+      "status": "ok",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "stars": 9428,
+      "status": "ok",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "stars": 2234,
+      "status": "ok",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "name": "agegr/pi-web",
+      "stars": 9816,
+      "status": "ok",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "stars": 11913,
+      "status": "ok",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "name": "openai/whisper",
+      "stars": 116880,
+      "status": "ok",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "name": "RxinnotRstar/Rxinns-video-museum",
+      "stars": 7826,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "stars": 62346,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "anthropics/claude-code-action",
+      "stars": 11311,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "future-agi/future-agi",
+      "stars": 7889,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "stars": 15466,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "meta/astryx",
+      "stars": 38258,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 175880,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "thesysdev/openui",
+      "stars": 28496,
+      "status": "ok",
+      "last_seen": "2026-12-27"
+    },
+    {
+      "name": "BerriAI/litellm",
+      "stars": 66377,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "Gamer92000/echo-dot-assist",
+      "stars": 4568,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "armanlife/arman-vpn-client",
+      "stars": 3121,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "stars": 84875,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "ccch1mneyyy/dsh-TUI",
+      "stars": 9954,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "mlflow/mlflow",
+      "stars": 30870,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "stars": 117264,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "pydantic/monty",
+      "stars": 10512,
+      "status": "ok",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "stars": 14552,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "anthropics/sandbox-runtime",
+      "stars": 8757,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "anthropics/skills",
+      "stars": 213551,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "earendil-works/pi",
+      "stars": 130532,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "f/prompts.chat",
+      "stars": 181801,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "stars": 15363,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "google/skills",
+      "stars": 27952,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "stars": 103267,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "stablyai/orca",
+      "stars": 223404,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "x119/OpenIHU",
+      "stars": 413,
+      "status": "ok",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "name": "apache/kafka",
+      "stars": 34568,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "appwrite/appwrite",
+      "stars": 59567,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "dmlc/xgboost",
+      "stars": 29258,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "electron/electron",
+      "stars": 124702,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "eslint/eslint",
+      "stars": 27826,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "evanw/esbuild",
+      "stars": 40411,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "gohugoio/hugo",
+      "stars": 91107,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "golang/go",
+      "stars": 138727,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "keycloak/keycloak",
+      "stars": 38807,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "mongodb/mongo",
+      "stars": 28854,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "mrdoob/three.js",
+      "stars": 123393,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "stars": 215991,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "pydantic/pydantic",
+      "stars": 30553,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "ruvnet/RuView",
+      "stars": 110824,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "solidjs/solid",
+      "stars": 37298,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "sveltejs/svelte",
+      "stars": 90550,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "vllm-project/vllm",
+      "stars": 99844,
+      "status": "ok",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "name": "1jehuang/jcode",
+      "stars": 24270,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "stars": 44876,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "Jakubantalik/transitions.dev",
+      "stars": 8676,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "stars": 15837,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "MengTo/Skills",
+      "stars": 14631,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "NVIDIA/garak",
+      "stars": 13751,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "stars": 13087,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "google-research/harness2",
+      "stars": 34009,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "google/GNM",
+      "stars": 11419,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "stars": 6624,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "stars": 55922,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "twbs/bootstrap",
+      "stars": 175701,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "vitejs/vite",
+      "stars": 85132,
+      "status": "ok",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "stars": 1431,
+      "status": "ok",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "name": "HuskerMinion/techo5",
+      "stars": 2493,
+      "status": "ok",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "stars": 78954,
+      "status": "ok",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "stars": 331786,
+      "status": "ok",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "stars": 137849,
+      "status": "ok",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "name": "scenario-labs/skills",
+      "stars": 6205,
+      "status": "ok",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "name": "SnailSploit/Claude-Red",
+      "stars": 13714,
+      "status": "ok",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "stars": 985,
+      "status": "ok",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "name": "ag-ui-protocol/ag-ui",
+      "stars": 24107,
+      "status": "ok",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "name": "antirez/ds4",
+      "stars": 25376,
+      "status": "ok",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "name": "immich-app/immich",
+      "stars": 124765,
+      "status": "ok",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "stars": 17325,
+      "status": "ok",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "stars": 4551,
+      "status": "ok",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "name": "commaai/openpilot",
+      "stars": 66942,
+      "status": "ok",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "stars": 8678,
+      "status": "ok",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "stars": 15400,
+      "status": "ok",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "stars": 41500,
+      "status": "ok",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "name": "obra/superpowers",
+      "stars": 345633,
+      "status": "ok",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "name": "openai/plugins",
+      "stars": 13576,
+      "status": "ok",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "name": "php/php-src",
+      "stars": 42063,
+      "status": "ok",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "stars": 76945,
+      "status": "ok",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "stars": 4495,
+      "status": "ok",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "stars": 3608,
+      "status": "ok",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "stars": 2634,
+      "status": "ok",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "stars": 4150,
+      "status": "ok",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "name": "gofiber/fiber",
+      "stars": 41242,
+      "status": "ok",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "stars": 116430,
+      "status": "ok",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "stars": 16326,
+      "status": "ok",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "stars": 11450,
+      "status": "ok",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "stars": 45225,
+      "status": "ok",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "stars": 50777,
+      "status": "ok",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "stars": 26017,
+      "status": "ok",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "stars": 42127,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "stars": 221972,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "stars": 55498,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "stars": 10642,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "abhinavxd/libredesk",
+      "stars": 5888,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "antoniaci/blackbird",
+      "stars": 11495,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "stars": 91177,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "stars": 96471,
+      "status": "ok",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "stars": 58387,
+      "status": "ok",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "name": "CopilotKit/OpenBot",
+      "stars": 17105,
+      "status": "ok",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "stars": 2477,
+      "status": "ok",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "stars": 27927,
+      "status": "ok",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "name": "weave-os/router",
+      "stars": 6536,
+      "status": "ok",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "stars": 9232,
+      "status": "ok",
+      "last_seen": "2026-12-13"
+    },
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "stars": 24958,
+      "status": "ok",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "stars": 4490,
+      "status": "ok",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "stars": 14166,
+      "status": "ok",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "stars": 1802,
+      "status": "ok",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "stars": 77126,
+      "status": "ok",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "name": "xtool-org/xtool",
+      "stars": 20116,
+      "status": "ok",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "stars": 10683,
+      "status": "ok",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "stars": 79682,
+      "status": "ok",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "stars": 13193,
+      "status": "ok",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "stars": 26121,
+      "status": "ok",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "name": "rancher/rancher",
+      "stars": 26503,
+      "status": "ok",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "stars": 85632,
+      "status": "ok",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "stars": 85771,
+      "status": "ok",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 64972,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "stars": 16178,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "stars": 24293,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "fluxcd/flux2",
+      "stars": 8878,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "goharbor/harbor",
+      "stars": 30280,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "grafana/loki",
+      "stars": 29689,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "helm/helm",
+      "stars": 30830,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "stars": 33951,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "jesdga95/basalt",
+      "stars": 11040,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "nodejs/node",
+      "stars": 122803,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "prettier/prettier",
+      "stars": 52878,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "prometheus/prometheus",
+      "stars": 68533,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "stars": 84659,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "zeux/meshoptimizer",
+      "stars": 9768,
+      "status": "ok",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "name": "Infisical/infisical",
+      "stars": 34574,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "stars": 71553,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "stars": 202761,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "stars": 92585,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "flectar/mail",
+      "stars": 6017,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "jundot/omlx",
+      "stars": 26570,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "lukasz-madon/awesome-remote-job",
+      "stars": 56824,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "tt-a1i/archify",
+      "stars": 115472,
+      "status": "ok",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "stars": 5289,
+      "status": "ok",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "stars": 82790,
+      "status": "ok",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "stars": 148857,
+      "status": "ok",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "name": "cursor/plugins",
+      "stars": 30683,
+      "status": "ok",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "stars": 2679,
+      "status": "ok",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "stars": 141220,
+      "status": "ok",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "stars": 127876,
+      "status": "ok",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "stars": 21692,
+      "status": "ok",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "stars": 3867,
+      "status": "ok",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "stars": 76430,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "Tracer-Cloud/opensre",
+      "stars": 18466,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "XiaoYouChR/Ghost-Downloader-3",
+      "stars": 26594,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "stars": 84731,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "stars": 41314,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "stars": 225565,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "stars": 19162,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "stars": 78061,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "mjmirza/app-store-compliance",
+      "stars": 12411,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "stars": 88782,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "nginx/nginx",
+      "stars": 34746,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "openvinotoolkit/openvino",
+      "stars": 13961,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "stars": 83450,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "stars": 25661,
+      "status": "ok",
+      "last_seen": "2026-12-04"
+    }
+  ]
+}
