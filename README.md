@@ -14,14 +14,15 @@
 <!-- reports:index:start -->
 ## 最新报告
 
-- **日报**：[2026-12-31](reports/daily/2026-12-31.md)
-- **月报**：[2026-12](reports/monthly/2026-12.md)
-- **年报**：[2026](reports/yearly/2026.md)
+- **日报**：[2027-01-01](reports/daily/2027-01-01.md)
+- **月报**：[2027-01](reports/monthly/2027-01.md)
+- **年报**：[2027](reports/yearly/2027.md)
 
 ## 历史报告
 
 ### 日报（最新在前）
 
+- [2027-01-01](reports/daily/2027-01-01.md)
 - [2026-12-31](reports/daily/2026-12-31.md)
 - [2026-12-30](reports/daily/2026-12-30.md)
 - [2026-12-29](reports/daily/2026-12-29.md)
@@ -51,15 +52,16 @@
 - [2026-12-04](reports/daily/2026-12-04.md)
 - [2026-12-03](reports/daily/2026-12-03.md)
 - [2026-12-01](reports/daily/2026-12-01.md)
-- [2026-11-30](reports/daily/2026-11-30.md)
 
 ### 月报（最新在前）
 
+- [2027-01](reports/monthly/2027-01.md)
 - [2026-12](reports/monthly/2026-12.md)
 - [2026-11](reports/monthly/2026-11.md)
 
 ### 年报（最新在前）
 
+- [2027](reports/yearly/2027.md)
 - [2026](reports/yearly/2026.md)
 
 <!-- reports:index:end -->
